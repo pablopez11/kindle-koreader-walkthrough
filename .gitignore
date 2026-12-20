@@ -1,0 +1,8 @@
+*.bin
+*.zip
+*.tar.gz
+*.epub
+*.pdf
+*.log
+*.lua
+settings/
